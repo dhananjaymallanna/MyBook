@@ -6,17 +6,19 @@ abstract: "Search, analytics, and intelligence interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Ingest or maintain the source data required for the requested search, ranking, analytics, or alert behavior.
-- Let authorized users query results using the filters, time ranges, or preferences in scope.
-- Refresh derived results as source data changes and expose freshness or confidence where relevant.
-- Provide controls for subscriptions, thresholds, or saved views where requested.
+- Support the core operation of design a suggestion system
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Set measurable freshness, query-latency, and throughput objectives.
-- Define correctness bounds for aggregation, ranking, deduplication, and late-arriving data.
-- Protect user and event data and enforce tenant access boundaries.
-- Make data lag, query failures, alert delivery, and cost visible to operators.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

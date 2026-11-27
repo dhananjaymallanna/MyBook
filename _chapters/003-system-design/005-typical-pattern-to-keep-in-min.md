@@ -6,119 +6,19 @@ abstract: Typical Pattern to keep in mind
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of typical pattern to keep in mind
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-<table>
-   <tr>
-      <td>
-         <p>Application architecture patterns</p>
-         <ul>
-            <li>Monolithic architecture</li>
-            <li>Microservice architecture</li>
-         </ul>
-         <p>Decomposition</p>
-         <ul>
-            <li>Decompose by business capability</li>
-            <li>Decompose by subdomain</li>
-            <li>Self-contained Service</li>
-            <li>Service per team</li>
-         </ul>
-         <p>Refactoring to microservices</p>
-         <ul>
-            <li>Strangler Application</li>
-            <li>Anti-corruption layer</li>
-         </ul>
-         <p>Data management</p>
-         <ul>
-            <li>Database per Service</li>
-            <li>Shared database</li>
-            <li>Saga</li>
-            <li>Command-side replica</li>
-            <li>API Composition</li>
-            <li>CQRS</li>
-            <li>Domain event</li>
-            <li>Event sourcing</li>
-         </ul>
-         <p>Transactional messaging</p>
-         <ul>
-            <li>Transactional outbox</li>
-            <li>Transaction log tailing</li>
-            <li>Polling publisher</li>
-         </ul>
-         <p>Testing</p>
-         <ul>
-            <li>Service Component Test</li>
-            <li>Consumer-driven contract test</li>
-            <li>Consumer-side contract test</li>
-         </ul>
-         <p>Deployment patterns</p>
-         <ul>
-            <li>Multiple service instances per host</li>
-            <li>Service instance per host</li>
-            <li>Service instance per VM</li>
-            <li>Service instance per Container</li>
-            <li>Serverless deployment</li>
-            <li>Service deployment platform</li>
-         </ul>
-      </td>
-      <td>
-         <p>Cross cutting concerns</p>
-         <ul>
-            <li>Microservice chassis</li>
-            <li>Service Template</li>
-            <li>Externalized configuration</li>
-         </ul>
-         <p>Communication style</p>
-         <ul>
-            <li>Remote Procedure Invocation</li>
-            <li>Messaging</li>
-            <li>Domain-specific protocol</li>
-            <li>Idempotent Consumer</li>
-         </ul>
-         <p>External API</p>
-         <ul>
-            <li>API gateway</li>
-            <li>Backend for front-end</li>
-         </ul>
-         <p>Service discovery</p>
-         <ul>
-            <li>Client-side discovery</li>
-            <li>Server-side discovery</li>
-            <li>Service registry</li>
-            <li>Self registration</li>
-            <li>3rd party registration</li>
-         </ul>
-         <p>Reliability</p>
-         <ul>
-            <li>Circuit Breaker</li>
-         </ul>
-         <p>Security</p>
-         <ul>
-            <li>Access Token</li>
-         </ul>
-         <p>Observability</p>
-         <ul>
-            <li>Log aggregation</li>
-            <li>Application metrics</li>
-            <li>Audit logging</li>
-            <li>Distributed tracing</li>
-            <li>Exception tracking</li>
-            <li>Health check API</li>
-            <li>Log deployments and changes</li>
-         </ul>
-         <p>UI patterns</p>
-         <ul>
-            <li>Server-side page fragment composition</li>
-            <li>Client-side UI composition</li>
-         </ul>
-      </td>
-   </tr>
-</table>
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Microservices Design Patterns
 

@@ -10,17 +10,19 @@ abstract: "Transactions and commerce interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Create and manage the primary transaction or listing lifecycle from initiation through completion or cancellation.
-- Support lookup of current status, transaction history, and the parties or items involved.
-- Apply domain rules for pricing, eligibility, inventory, settlement, or auction outcomes as stated in the prompt.
-- Provide auditable records for user actions and externally visible state changes.
+- Support the core operation of design a billing and auctioning system similar to ebay
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Prevent duplicate or conflicting transactions under retries and concurrent requests; define the required consistency boundary.
-- Protect account, payment, and transaction data with authentication, authorization, encryption, and auditable access.
-- Set explicit latency and availability targets for read and write paths, including degraded operation during dependency failures.
-- Define reconciliation, recovery, and retention objectives for financial or order records.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

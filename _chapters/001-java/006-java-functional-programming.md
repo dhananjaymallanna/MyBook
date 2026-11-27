@@ -6,94 +6,19 @@ abstract: Java functional programming
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of java functional programming
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-**what do you mean by functional?**
-it is an interface that contains only one abstract method.
-
-**what is predicate ?**
-predicates mean functions with one argument that return a boolean value
-
-consider an example:
-
-```java
-@FunctionalInterface
-public interface EvenOdd {
-    
-    Boolean isEven(int number);
-    // rest can be only complete methods
-}
-```
-
-in this there is only one method hence that is an potential predicate.
-
-The above defined predicate can be used in the following manner:
-
-```java
-
-public class StreamOne
- {
-    public static void main(String[] args) {
-        EvenOdd evenOdd = num-> num%2==0; //Here we have provided the implementation for that predicate.
-        System.out.println("\n\n");
-        System.out.println(evenOdd.isEven(20));
-        System.out.println(evenOdd.isEven(21));
-    }
-}
-
-```
-
-for simpler understanding, we could consider the example as:
-
-```java
-
-public boolean isEven(int num){
-
-    Boolean val = num%2==0;
-    return val;
-}
-
-```
-
-if we look carefully the compiler already knows that:
-
-* method is alway public as this is from an interface
-* compiler knows that it has a boolean return type, as there is only one method to look at.
-* compiler knows the method name, as there is only one method to look at.
-  
-so we can omit all that info to
-
-```java
-
-(num)->{
-    Boolean val = num%2==0;
-    return val;
-}
-
-```
-
-and now because it has only one argument, we can get away with the bracket
-
-```java
-num->{
-    Boolean val = num%2==0;
-    return val;
-}
-
-```
-
-if we can make the method body to one liner then we can even remove the curly braces.
-
-```java
-num -> num%2==0;
-```
-
-That is how we got this predicate.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Java provided functional interfaces
 

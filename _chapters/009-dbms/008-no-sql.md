@@ -6,28 +6,19 @@ abstract: no-sql databases concepts
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of no-sql
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-# Acid and Base
-
-- Atomic: Each task in a transaction succeeds or the entire transaction is rolled back.
-- Consistent: A transaction maintains a valid state for the database before and after its completion and cannot leave the database in an inconsistent state.
-- Isolated: A transaction not yet committed must not interfere with another transaction and must remain isolated.
-- Durable: Committed transactions persist in the database and can be recovered in case of database failure.
-  While these characteristics seem obvious for most of the applications, they are not suitable for horizontal scaling, high availability, performance and fault tolerance.
-
-The alternative to ACID is BASE which is what NoSQL databases follow:
-
-- Basically Available: The system is guaranteed to be available in event of failure.
-- Soft State: The state of the data could change without application interactions due to eventual consistency.
-- Eventual Consistency: The system will be eventually consistent after the application input. The data will be replicated to different nodes and will eventually reach a consistent state. But the consistency is not guaranteed at a transaction level.
-
-The BASE systems allow horizontal scaling, fault tolerance and high availability at the cost of consistency. So, if your application requires high availability and scalability, a NoSQL Database built on BASE properties might be suitable.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## **CAP Theorem**
 

@@ -6,17 +6,19 @@ abstract: "Scheduling and resource allocation interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Create, view, change, and cancel bookings or allocations for the resources described in the prompt.
-- Search availability by the relevant time, location, capacity, or participant constraints.
-- Notify affected users when a booking, assignment, or availability state changes.
-- Provide history and current status for users, operators, and resource owners.
+- Support the core operation of design and architecture - appointment booking for a hospital where each doctor can open slots independently of any time period
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Prevent double booking and define how conflicting requests are serialized or rejected.
-- Keep availability queries responsive during peak demand and define freshness expectations.
-- Handle retries, time-zone boundaries, cancellation races, and partial notification failures safely.
-- Protect personal and location data and make allocation decisions observable and auditable.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

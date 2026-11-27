@@ -6,17 +6,19 @@ abstract: "Interactive and collaborative systems interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Create sessions or shared spaces and let authorized participants join, leave, and view current state.
-- Accept user actions and propagate relevant state changes to other participants.
-- Support reconnection, state recovery, and history or audit views where required.
-- Enforce participant permissions and domain rules during concurrent actions.
+- Support the core operation of design subscription-based sports website which can display scores, game status, history for any games
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Define interaction latency, ordering, conflict resolution, and consistency expectations.
-- Support reconnects and partial network failure without silently losing accepted changes.
-- Scale concurrent sessions and participants while isolating abusive or overloaded sessions.
-- Protect private content and provide operational visibility into synchronization health.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

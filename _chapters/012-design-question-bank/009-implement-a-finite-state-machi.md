@@ -12,17 +12,19 @@ abstract: "Messaging and event delivery interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Accept messages or events from authorized producers and route them to the intended recipients or subscribers.
-- Support subscription, filtering, delivery status, and runtime changes to subscribers or destinations where required.
-- Retry transient failures and expose failed, delayed, or dead-lettered work for inspection.
-- Allow producers or consumers to identify and safely handle duplicate deliveries.
+- Support the core operation of implement a finite state machine
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Specify delivery semantics, ordering scope, retention, and replay behavior.
-- Meet explicit latency and throughput objectives while isolating noisy tenants or consumers.
-- Protect message payloads and endpoint credentials; prevent unauthorized subscriptions and delivery.
-- Remain observable during provider failures, backlogs, retry storms, and partial regional outages.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

@@ -6,17 +6,19 @@ abstract: "Identity, trust, and access interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Register or recognize identities and authenticate actors using the factors or credentials in scope.
-- Authorize actions against the relevant user, resource, role, policy, or context.
-- Support credential lifecycle, revocation, recovery, and administrative review.
-- Record security-sensitive decisions and changes for investigation.
+- Support the core operation of designing a id card system which employees use to access any zone/premises
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Resist impersonation, replay, brute force, privilege escalation, and cross-tenant access.
-- Define secure behavior during dependency outages, stale policy, and credential revocation delays.
-- Meet explicit decision latency and availability targets without weakening security silently.
-- Minimize sensitive data collection and make access auditable.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

@@ -6,22 +6,16 @@ abstract: The principles and core philosophy behind Uncoding.
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of foundations & philosophy
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-![image-title-here](assets/gitbook/images/prelude.png){:class="img-responsive"}
-
----
-**I am not bound by good deeds, nor bad deeds, nor happiness or sadness, <br>
-nor I am bound by sacred hymns, nor religious places, nor vedas or sacrifices, <br>
-I am not the Experience , nor an object to be Experienced, nor the Experiencer, <br>
-I am the Consciousness, I am Shiva, I am Shiva .**
-
-{% if site.baseurl_canonical %}
-  The latest version of Uncoding can always be found at  
-  <a href="{{site.baseurl_canonical}}{{page.url}}">{{site.baseurl_canonical}}{{page.url}}</a>.
-{% endif %}
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails

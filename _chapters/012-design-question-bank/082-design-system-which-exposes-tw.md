@@ -11,17 +11,19 @@ abstract: "Media transfer and delivery interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Accept media uploads or source references and track each asset through its processing lifecycle.
-- Resume interrupted transfers and expose progress, validation, processing, and failure status.
-- Make completed media discoverable and deliverable to authorized clients in supported formats or qualities.
-- Support lifecycle actions such as retry, cancel, delete, or retention according to the prompt.
+- Support the core operation of design system which exposes two apis
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Support large files, unreliable networks, bursty ingest, and efficient bandwidth use.
-- Define processing latency, playback or download startup, and availability targets.
-- Protect content and user data with access controls, integrity checks, and retention policies.
-- Scale storage and processing capacity while making failures, backlog, and cost visible.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

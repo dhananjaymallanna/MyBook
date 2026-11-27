@@ -6,15 +6,16 @@ abstract: Java code debugging and fixing compilation errors
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of java code debugging
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-[to learn java coding aspects](https://jenkov.com/tutorials/java-functional-programming/functional-composition.html)
-
-### code debugging
-
-{% pdf "assets/gitbook/pdf/errors.pdf" %}
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails

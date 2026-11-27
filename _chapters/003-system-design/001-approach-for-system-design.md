@@ -6,22 +6,19 @@ abstract: Approach for System Design
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of approach for system design
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-System design is the process of defining the architecture, interfaces, and
-data for a system that satisfies specific business requirements. A good system
-design requires engineers to think about everything in an infrastructure, from
-the hardware/software, down to the data and how it’s stored.
-
-As a senior software engineer, you are demanded a better understanding
-of how you solve a particular design problem, how you respond when
-there is more than expected traffic on your system, how you design the
-database of your system and many more.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Basic
 

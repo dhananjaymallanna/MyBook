@@ -6,24 +6,16 @@ abstract: Performamce Tuning
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of performamce tuning
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-| **Antipattern**            | **Description**                                                                           |
-| ---------------------- | ------------------------------------------------------------------------------------- |
-| Busy Database          | Offloading too much processing to a data store.                                       |
-| Busy Front End         | Moving resource-intensive tasks onto background threads.                              |
-| Chatty I/O             | Continually sending many small network requests.                                      |
-| Extraneous Fetching    | Retrieving more data than is needed, resulting in unnecessary I/O.                    |
-| Improper Instantiation | Repeatedly creating and destroying objects that are designed to be shared and reused. |
-| Monolithic Persistence | Using the same data store for data with very different usage patterns.                |
-| No Caching             | Failing to cache data.                                                                |
-| Noisy Neighbor         | A single tenant uses a disproportionate amount of the resources.                      |
-| Retry Storm            | Retrying failed requests to a server too often.                                       |
-| Synchronous I/O        | Blocking the calling thread while I/O completes.                                      |
-
-
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails

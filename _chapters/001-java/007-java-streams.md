@@ -6,46 +6,19 @@ abstract: Java Streams usage and sort of cookbook
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of java streams
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-### Interfaces
-
-* [ ] BaseStream
-* [ ] Collector
-* [ ] DoubleStream
-* [ ] DoubleStream.Builder
-* [ ] IntStream
-* [ ] IntStream.Builder
-* [ ] LongStream
-* [ ] LongStream.Builder
-* [ ] Stream
-* [ ] Stream.Builder
-
-### Classes
-
-* [ ] Collectors
-* [ ] StreamSupport
-
-### Enums
-
-* [ ] Collector.Characteristics
-
-Lets start with
-
-### what is a java stream?
-
-Java streams represent a pipeline through which data will flow and the functions to operate on the data. A pipeline in this instance consists of a stream source, followed by zero or more intermediate operations, and a terminal operation.
-
-which has the defination as `public interface BaseStream<T,S extends BaseStream<T,S>> extends AutoCloseable`
-
-### what does AutoCloseable signify?
-
-An object that may hold resources (such as file or socket handles) until it is closed. The close() method of an AutoCloseable object is called automatically when exiting a try -with-resources block for which the object has been declared in the resource specification header.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Java stream
 

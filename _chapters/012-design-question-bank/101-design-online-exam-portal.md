@@ -13,17 +13,19 @@ abstract: "Learning and assessment products interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Manage users, content, assessments, attempts, and results required by the prompt.
-- Support discovery, access, progress tracking, and resume behavior where relevant.
-- Apply scoring, eligibility, timing, ranking, and content ownership rules.
-- Notify learners or content owners about meaningful state changes.
+- Support the core operation of design online exam portal
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Preserve assessment integrity and prevent unauthorized access to questions or results.
-- Handle concurrent sessions and peak submission traffic without losing completed work.
-- Define result accuracy, availability, and reporting freshness targets.
-- Support accessibility, auditability, and privacy requirements for learner data.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

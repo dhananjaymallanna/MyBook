@@ -18,17 +18,19 @@ abstract: "Data systems and storage interview practice prompt."
 
 ## Functional requirements (FR)
 
-- Create, update, retrieve, and remove the records or objects described in the prompt.
-- Support the required query, index, eviction, replication, or recovery operations.
-- Define behavior for concurrent reads and writes, invalid inputs, and expired or unavailable data.
-- Expose operational state such as capacity, health, replication progress, or eviction decisions.
+- Support the core operation of you are required to implement an in-memory cache module/library which you will embed in your application to improve the application performance, by holding heavily accessed (read/written) application specific objects. to start, we would begin with following minimal requirements
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- Specify consistency, durability, and recovery guarantees for each operation.
-- Set latency, throughput, memory, and storage targets for expected and peak workloads.
-- Handle hot keys, skew, resource exhaustion, and node failure without corrupting data.
-- Define backup, migration, compatibility, and observability requirements.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
 
 ## Principal-level discussion
 

@@ -7,11 +7,16 @@ abstract: Production-grade architecture drills designed for Principal and Staff 
 
 ## Functional requirements (FR)
 
-- _Add functional requirements here._
+- Support the core operation of system design practice drills
+- Expose a clean API for external integration
+- Enable CRUD operations for the main entity
+- Provide validation and graceful error handling for user input
 
 ## Non-functional requirements (NFR)
 
-- _Add non‑functional requirements here._
-
-
-Practice moving from ambiguous requirements to production-grade architectures. In Principal and Staff Engineer interviews, the differentiator is not memorized diagrams—it is how you shape requirements, reason through trade-offs, and design for operational reality.
+- Handle at least 10 000 concurrent users
+- Provide sub‑second response latency for read operations
+- Ensure data is encrypted at rest and in transit
+- Achieve 99.9 % availability
+- Be horizontally scalable
+- Log all critical operations with auditable trails
